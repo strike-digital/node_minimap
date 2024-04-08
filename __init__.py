@@ -11,21 +11,6 @@
 # You should have received a copy of the GNU General Public License
 # along with this program. If not, see <http://www.gnu.org/licenses/>.
 
-# Nodes that have the wrong colour:
-# Separate/combine xyz
-# Value
-# Align euler to vector
-# Field at index
-# Object info
-# Most of the compostior nodes
-
-# I can now better approximate this by using the nodeitems_builtins module
-
-# Ideas:
-# reference images
-# Notes
-# socket aligned snapping for reroutes
-
 bl_info = {
     "name": "Node Minimap",
     "author": "Andrew Stevenson",
@@ -33,11 +18,10 @@ bl_info = {
     "blender": (3, 0, 0),
     "version": (0, 0, 1),
     "location": "Node editor > Header",
-    "category": "Node"
+    "category": "Node",
 }
 
-from .shared import auto_load
-
+from . import auto_load
 
 auto_load.init()
 
