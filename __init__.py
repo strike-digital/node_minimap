@@ -15,9 +15,9 @@ bl_info = {
     "name": "Node Minimap",
     "author": "Andrew Stevenson",
     "description": "Adds a minimap to the corner of the node editor",
-    "blender": (3, 0, 0),
-    "version": (0, 0, 1),
-    "location": "Node editor > Header",
+    "blender": (4, 1, 0),
+    "version": (2, 0, 0),
+    "location": "Node editor",
     "category": "Node",
 }
 
